@@ -1,0 +1,15 @@
+{
+  "client_id": "https://linax0419-eng.github.io/shop-agent/v2.json",
+  "client_name": "BugHunt Research Agent",
+  "client_uri": "https://linax0419-eng.github.io/shop-agent/",
+  "application_type": "web",
+  "token_endpoint_auth_method": "none",
+  "grant_types": [
+    "authorization_code",
+    "refresh_token",
+    "urn:ietf:params:oauth:grant-type:device_code"
+  ],
+  "response_types": ["code"],
+  "redirect_uris": ["https://linax0419-eng.github.io/shop-agent/callback"],
+  "scope": "personal_agent pay:wallet:read pay:wallet:payment_request:approve pay:addresses:read"
+}
